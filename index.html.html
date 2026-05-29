@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <body>
+
+    <!-- Texto con contador -->
+    <p>
+        Clics: <span id="contador">0</span>
+    </p>
+
+    <!-- Botón -->
+    <button id="btnContar">
+        Incrementar
+    </button>
+
+    <script>
+
+        // Variable que guarda el número
+        let numero = 0;
+
+        // Obtener el botón
+        let boton = document.getElementById("btnContar");
+
+        // Evento al hacer clic
+        boton.addEventListener("click", function() {
+
+            // Incrementar en 1
+            numero++;
+
+            // Mostrar el nuevo número
+            document.getElementById("contador").textContent = numero;
+
+        });
+
+    </script>
+
+</body>
+</html>
+    <body>
+
+    <!-- Caja -->
+    <div id="caja" 
+         style="width:100px; height:100px; background:gray;">
+    </div>
+
+    <br>
+
+    <!-- Botón -->
+    <button onclick="alternarLuz()">
+        Interruptor
+    </button>
+
+    <script>
+        function alternarLuz() {
+
+            // Obtener la caja
+            let caja = document.getElementById("caja");
+
+            // Verificar el color actual
+            if (caja.style.background == "gray") {
+                caja.style.background = "yellow";
+            } else {
+                caja.style.background = "gray";
+            }
+        }
+    </script>
+
+</body>
+</html>
+    <body>
+
+<form id="frmFechas">
+    <input type="month" id="meses"><br><br>
+
+    <input type="week" id="semanas"><br><br>
+
+    <input type="email" id="correo" placeholder="Correo"><br><br>
+
+    <button type="submit">Enviar</button>
+</form>
+
+<script>
+
+const frmFechas = document.getElementById('frmFechas')
+let correo = document.getElementById('correo')
+let meses = document.getElementById('meses')
+let semanas = document.getElementById('semanas')
+
+frmFechas.addEventListener('submit', (e) => {
+
+    e.preventDefault()
+
+    document.writeln('Datos enviados... <br>')
+    document.writeln(correo.value + '<br>')
+    document.writeln(meses.value + '<br>')
+    document.writeln(semanas.value + '<br>')
+
+})
+
+</script>
+
+</body>
+</html>
+    <body>
+
+<h1>Eventos</h1>
+
+<audio id="audio" 
+       onplay="playAudio()" 
+       onpause="enPausa()" 
+       src="ElevenLabs_Un_susurro_rápido_de_un_secreto__'Está_detrás_de_ti'.mp3"
+       controls>
+</audio>
+
+<br><br>
+
+<input 
+    style="width:300px;" 
+    type="label" 
+    id="lblaudio" 
+    value="" 
+    readonly>
+
+<script>
+
+function playAudio(){
+    document.getElementById("lblaudio").value =
+    "The Animals - The House Of The Rising Sun";
+}
+
+function enPausa(){
+    document.getElementById("lblaudio").value =
+    "En Pausa...";
+}
+
+</script>
+
+</body>
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Ejercicios</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color: #111827;
+            color: white;
+        }
+
+        section{
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        h1{
+            margin-bottom: 20px;
+            font-size: 40px;
+        }
+
+        p{
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        button{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input{
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 15px;
+            width: 250px;
+        }
+
+        /* SECCIÓN 1 */
+        .ejercicio1{
+            background: linear-gradient(135deg, #2563eb, #06b6d4);
+        }
+
+        .ejercicio1 button{
+            background-color: white;
+            color: #2563eb;
+        }
+
+        /* SECCIÓN 2 */
+        .ejercicio2{
+            background: linear-gradient(135deg, #7c3aed, #ec4899);
+        }
+
+        .ejercicio2 button{
+            background-color: black;
+            color: white;
+        }
+
+        /* SECCIÓN 3 */
+        .ejercicio3{
+            background: linear-gradient(135deg, #059669, #84cc16);
+        }
+
+        .ejercicio3 button{
+            background-color: white;
+            color: green;
+        }
+
+      
